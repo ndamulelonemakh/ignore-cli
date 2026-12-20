@@ -1,3 +1,7 @@
 ignoredBuiltDependencies:
   - "@biomejs/biome"
   - esbuild
+
+overrides:
+  # GHSA-p4f5-76q4-ffq7: vite before 7.3.8 (pulled in by vitest) is critical.
+  vite: ^7.3.8
